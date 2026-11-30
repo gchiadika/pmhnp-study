@@ -1,5 +1,5 @@
 /* PMHNP Board Prep service worker */
-const VERSION = "20261128214432";
+const VERSION = "20261130141503";
 const CACHE = `pmhnp-${VERSION}`;
 const PRECACHE = [
   "./",
