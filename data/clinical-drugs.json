@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "note": "De-identified clinical exposure list for study. No case counts or dates.",
   "drugs": [
     {
@@ -276,6 +276,22 @@
       "pearl": "Prodrug stimulant; also binge-eating label; still monitor CV vitals."
     },
     {
+      "id": "methylphenidate",
+      "generic": "methylphenidate",
+      "supportive": false,
+      "course": "ADHD medications",
+      "pearl": "First-line stimulant for ADHD; IR and ER products differ. Schedule II, boxed warning for misuse/diversion. Monitor BP/HR, height/weight, appetite, sleep.",
+      "aliases": [
+        "Ritalin",
+        "Concerta",
+        "Ritalin LA",
+        "Daytrana",
+        "Jornay PM",
+        "Quillivant XR",
+        "Quillichew ER"
+      ]
+    },
+    {
       "id": "ondansetron",
       "generic": "ondansetron",
       "supportive": true,
@@ -418,6 +434,16 @@
       "pearl": "Long-acting benzo for panic/seizure indications; high dependence risk and falls in older adults.",
       "aliases": [
         "Klonopin"
+      ]
+    },
+    {
+      "id": "alprazolam",
+      "generic": "alprazolam",
+      "supportive": false,
+      "course": "Anxiolytics",
+      "pearl": "Short-acting benzo for anxiety and panic; not first-line vs SSRI/SNRI. Interdose rebound and high dependence/misuse risk; taper via a longer-acting benzo. Boxed warning with opioids.",
+      "aliases": [
+        "Xanax"
       ]
     },
     {
