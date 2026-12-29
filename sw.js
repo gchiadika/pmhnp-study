@@ -1,13 +1,13 @@
 /* PMHNP Board Prep service worker */
-const VERSION = "20261229004635";
+const VERSION = "20261229011431";
 const CACHE = `pmhnp-${VERSION}`;
 const PRECACHE = [
   "./",
   "./index.html",
   "./manifest.json",
   "./version.txt",
-  "./app-COLJ2A2M.js",
-  "./app-PVDBSRZQ.css",
+  "./app-7ZFB7GIV.js",
+  "./app-LE4CKRFU.css",
   "./icon-192.png",
   "./icon-512.png",
   "./icon-maskable-192.png",
